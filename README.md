@@ -4,6 +4,8 @@ A browser idle game about tending a sacred flame. Click to gather energy, or wai
 
 ![A blue flame in a stone bowl, with energy at the top left and upgrades on the right](images/gameplay.png)
 
+### [Play it in your browser](https://prophecy-game.vercel.app)
+
 ## How to play
 
 1. **Click the flame** to gain Divine Energy. Clicking often builds up click power, which fades when you stop.
